@@ -1,0 +1,18 @@
+.todos {
+  width: 30%;
+  background-color: rgb(123, 108, 108);
+  margin: auto;
+  padding: 50px 50px 50px 150px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+  gap: 30px;
+}
+
+li{
+    font-size: 40px;
+    color: white;
+    
+}
+
+
